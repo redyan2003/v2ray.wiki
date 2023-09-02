@@ -3,7 +3,6 @@
 ## 温馨提示
 我们的永久域名是：[https://XXX.com/](https://XXX.com/)
 
-此 WIKI 仅作备份使用，内容可能无法与网站保持同步。
 
 ## V2Ray 一键安装脚本
 [V2Ray一键安装脚本](https://github.com/233boy/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)

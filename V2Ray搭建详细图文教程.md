@@ -473,7 +473,7 @@ VPS速度不好，用 mKCP
 处子之身，用 *TLS
 
 V2Ray 脚本说明
-请看：[V2Ray一键安装脚本](https://github.com/233boy/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)
+请看：[V2Ray一键安装脚本](https://github.com/redyan2003/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)
 
 哎呀，虽然脚本很好用，但是为了你能更加了解掌握各种使用技巧，还是建议看一虾吧！
 
@@ -483,7 +483,7 @@ V2Ray 脚本帮助
 反馈问题
 Telegram 群组：https://t.me/tg233boy
 
-Github 反馈：https://github.com/233boy/v2ray/issues
+Github 反馈：https://github.com/redyan2003/v2ray/issues
 
 分享
 如果这篇文章对你帮助的话，记得分享给你的小伙伴们哦！
